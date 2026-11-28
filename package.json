@@ -1,0 +1,9 @@
+{
+  "name": "qa-codeonly-1128",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plain Node server for QA (no Vite, no Storybook)",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
